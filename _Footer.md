@@ -1,0 +1,1 @@
+[CorpSR on Wago](https://addons.wago.io/addons/corpsr) · [Releases](https://github.com/Cerynna/CorpSR/releases) · [README](https://github.com/Cerynna/CorpSR#readme) · [Changelog](https://github.com/Cerynna/CorpSR/blob/main/CHANGELOG.md) · [Issues](https://github.com/Cerynna/CorpSR/issues)
