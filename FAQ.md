@@ -8,11 +8,14 @@ No. On this client, the game forbids addons to write in chat or to whisper on th
 **The announce or whisper buttons disappeared.**
 They are hidden during combat (the game doesn't allow touching them then). They come back when combat ends.
 
+**Can pickups (PUGs) reserve without the addon?**
+Yes: that is what `!SR` is for. They whisper `!SR [item] [item]` to an officer with the Session right, and then follow exactly the same rules as guild members (points, every roll type).
+
 **My `!SR` whisper wasn't taken into account.**
 In instances, the text of whispers may be hidden from addons. Send it before going in. Also check that the officer has the Session right and that the week isn't locked yet.
 
 **My `/roll 110` was refused.**
-The loot window shows why: no SR on that item, already won this week, not in the raid, out of the guild, wrong range, second roll, or too late (more than 2 seconds after the end).
+The loot window shows why: no SR on that item, already won this week, not in the raid, wrong range, second roll, or too late (more than 2 seconds after the end).
 
 **I can't change my SRs any more.**
 The week is locked (first item of the week, or an officer locked it). SRs open again with the weekly reset.

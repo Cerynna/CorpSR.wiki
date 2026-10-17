@@ -28,7 +28,7 @@ One column per right, one line per guild rank. Click a box to give or take a rig
 
 | Right | Allows |
 |---|---|
-| **Session** | open, lock, close, reopen, rename or delete a session; record the SRs of a member who whispers `!SR` |
+| **Session** | open, lock, close, reopen, rename or delete a session; record the SRs of a player (pickup or member) who whispers `!SR` |
 | **Loot** | start an item, read the rolls, validate the winner, send it to the bank or to disenchant |
 | **Fix points** | correct a player's points on an item, with a required reason |
 | **Cancel** | cancel an entry of the history, with a required reason |

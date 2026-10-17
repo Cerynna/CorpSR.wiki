@@ -23,11 +23,11 @@ The range of the roll gives the category. Priority is strict: a better category 
 | 5 | **Transmog** | `/roll 20` | roll |
 
 - An SR roll needs a valid SR on the item. Otherwise it is refused (“no SR on it”, or “already won this week”).
-- **+1 looted**: from your first win in **+1** during the week (or the session, GM setting). Wins in SR, +2, Transmog or free roll don't count. A `/roll 100` then counts as +1 looted. The items of one boss are handed out one after the other: whoever wins item 1 in +1 is already +1 looted on item 2.
+- **+1 looted**: from your first win in **+1** during the week (or the session, GM setting). Wins in SR, +2 or Transmog don't count. A `/roll 100` then counts as +1 looted. The items of one boss are handed out one after the other: whoever wins item 1 in +1 is already +1 looted on item 2.
 - **Only your first valid roll counts.** A second roll is refused.
 - **Ties**: the tied players roll again, in their category only.
 - **Several copies**: if N copies drop, the N best win.
-- Rolls must be made by guild members present in the raid (except for a free roll, open to everyone).
+- Rolls count for every player in the raid: **guild members and pickups (PUGs) follow exactly the same rules**, SRs and points included. A pickup reserves by whispering `!SR` to an officer.
 
 ## Points
 
@@ -36,7 +36,7 @@ The range of the roll gives the category. Priority is strict: a better category 
 - **Once the item has been rolled**, everyone who reserved it, was in the raid and **didn't get it** earns **+10 per SR** on it (+20 with a double SR).
 - The **winner earns nothing**. If they won **with an SR**, their points on that item go back to **0**.
 - Players who click **Pass** in their roll window earn nothing. Absent players earn nothing.
-- A drop credits once, even with several copies or a leftover free roll.
+- A drop credits once, even with several copies.
 - **Changing items** keeps your points in reserve: reserve the item again later and they come back.
 
 Example: you double-SR an item and lose it four weeks in a row: 4 × 20 = 80 points. The fifth time you roll 40: your total is 120.
@@ -45,14 +45,14 @@ Example: you double-SR an item and lose it four weeks in a row: 4 × 20 = 80 poi
 
 If several bosses can drop the same item, you can only win it once with your SR in a week:
 
-- As soon as you win the item (in SR, +1, +2, Transmog or free roll), your SRs on it are **used up** until the end of the week, double SR included.
+- As soon as you win the item (in SR, +1, +2 or Transmog), your SRs on it are **used up** until the end of the week, double SR included.
 - When it drops again, you earn no points on it, your `/roll 110` is refused (“already won this week”) and your roll window no longer offers SR. You can still roll +1, +2 or Transmog.
 - An item sent to the guild bank or to disenchant uses up nothing.
 - Cancelling the win gives the SR back. Next week, you can reserve it again.
 
 ## Nobody wants it
 
-The loot master chooses: **free roll** (`/roll 100`, open to the whole raid, pickups included), **guild bank** or **disenchant** (handed to the session's disenchanter). Free-roll and bank wins don't make you +1 looted.
+The loot master chooses: **guild bank** or **disenchant** (handed to the session's disenchanter). There is no free roll: pickups already roll with the same rules as the guild.
 
 ## The loot master has the last word
 

@@ -35,7 +35,7 @@
 
 ## Whispers
 
-| Whisper to an officer | Effect |
+| Whisper to an officer (anyone, pickups included) | Effect |
 |---|---|
 | `!SR [item] [item]` | records your SRs of the week |
 | `!SR` | gives you back your SRs of the week |

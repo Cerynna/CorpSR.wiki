@@ -27,13 +27,14 @@ La façon conseillée : le maître du butin prend **tout** le butin du boss dans
 
 - **Choisis l'objet** : clique une des icônes du butin (en haut à droite), glisse un objet de tes sacs sur la case de l'objet, ou tape son numéro. `×1` : nombre d'exemplaires (clic gauche +1, clic droit −1).
 - **Durée des jets** : le champ en haut, en secondes (5 à 120, 15 par défaut). Il vaut pour chaque objet et pour celui en cours ; la barre des raideurs le suit.
-- **Lancer** : ton clic annonce l'objet dans le chat de raid (`/rw` si tu es chef ou assistant, `/ra` sinon, `/p` en groupe), avec les fourchettes et le temps, puis lance les jets. **Jet libre** fait de même pour un jet ouvert à tous (pickups compris).
+- **Lancer** : ton clic annonce l'objet dans le chat de raid (`/rw` si tu es chef ou assistant, `/ra` sinon, `/p` en groupe), avec les fourchettes et le temps, puis lance les jets.
 - Le premier objet de la semaine verrouille les SR.
 
 ## 4. Lire les jets
 
+- Les membres de la guilde et les PU (pickups) jouent avec exactement les mêmes règles : un PU qui a réservé l'objet en chuchotant `!SR` joue SR avec ses points.
 - Les jets arrivent en direct, lus dans le chat. Ils sont classés par catégorie (SR > +1 > +1 DL > +2 > Transmo), puis par total. Le total SR = jet + points.
-- Les jets refusés affichent leur raison : mauvaise fourchette, pas de SR dessus, déjà gagné cette semaine, hors guilde, pas dans le raid, trop tard, deuxième jet…
+- Les jets refusés affichent leur raison : mauvaise fourchette, pas de SR dessus, déjà gagné cette semaine, pas dans le raid, trop tard, deuxième jet…
 - Ceux qui cliquent **Passer** s'affichent « passe ».
 - **Clic gauche** sur un jet : ce joueur devient le gagnant à la place du classement (re-clic : annuler). C'est inscrit comme choix du distributeur.
 - **Clic droit** sur un jet : le retire.
@@ -45,7 +46,7 @@ La façon conseillée : le maître du butin prend **tout** le butin du boss dans
 - **Valider** : ton clic annonce le ou les gagnants dans le chat de raid et inscrit l'attribution. S'il est tombé N exemplaires, les N meilleurs gagnent.
 - **Relancer ex æquo** : en cas d'égalité, ton clic l'annonce et seuls les ex æquo rejouent, dans leur catégorie.
 - **Annoncer** : renvoie le texte du moment.
-- **Personne** : personne n'en veut. Choisis alors **Jet libre**, **Banque de guilde** ou **Désenchanté**.
+- **Personne** : personne n'en veut. Choisis alors **Banque de guilde** ou **Désenchanté**.
 - **Annuler** : arrête l'objet sans le donner.
 - Les raideurs qui ont CorpSR voient aussi le gagnant dans leur chat.
 

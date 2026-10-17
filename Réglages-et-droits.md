@@ -28,7 +28,7 @@ Une colonne par droit, une ligne par grade de la guilde. Clique une case pour do
 
 | Droit | Permet de |
 |---|---|
-| **Session** | ouvrir, verrouiller, fermer, rouvrir, renommer ou supprimer une session ; inscrire les SR d'un membre qui chuchote `!SR` |
+| **Session** | ouvrir, verrouiller, fermer, rouvrir, renommer ou supprimer une session ; inscrire les SR d'un joueur (PU ou membre) qui chuchote `!SR` |
 | **Attribuer** | lancer un objet, lire les jets, valider le gagnant, l'envoyer en banque ou au désenchantement |
 | **Corriger** | corriger les points d'un joueur sur un objet, avec une raison obligatoire |
 | **Annuler** | annuler une ligne de l'historique, avec une raison obligatoire |

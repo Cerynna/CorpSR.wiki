@@ -36,7 +36,9 @@ Without CorpSR, just roll in chat: the loot master's CorpSR reads it.
 
 All the details: [Rules](Rules). Everyone's points: [Points and history](Points-and-History).
 
-## No addon? Use `!SR`
+## Pickups and players without the addon: `!SR`
+
+`!SR` is made for **pickups (PUGs)**: they reserve without installing anything, and then follow exactly the same rules as guild members (SRs, points, every roll type). A guild member without the addon can use it too.
 
 Whisper an officer who has the Session right:
 

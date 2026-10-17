@@ -35,7 +35,7 @@
 
 ## Chuchotements
 
-| À chuchoter à un officier | Effet |
+| À chuchoter à un officier (tout le monde, PU compris) | Effet |
 |---|---|
 | `!SR [objet] [objet]` | inscrit tes SR de la semaine |
 | `!SR` | te redonne tes SR de la semaine |

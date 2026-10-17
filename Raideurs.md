@@ -36,7 +36,9 @@ Sans CorpSR, joue simplement dans le chat : le CorpSR du maître du butin le lit
 
 Tous les détails : [Règles](Règles). Les points de tout le monde : [Points et historique](Points-et-historique).
 
-## Pas d'addon ? Utilise `!SR`
+## PU et joueurs sans l'addon : `!SR`
+
+`!SR` est fait pour les **PU (pickups)** : ils réservent sans rien installer, puis suivent exactement les mêmes règles que la guilde (SR, points, tous les types de jet). Un membre de la guilde sans l'addon peut s'en servir aussi.
 
 Chuchote à un officier qui a le droit Session :
 

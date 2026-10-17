@@ -8,11 +8,14 @@ Non. Sur ce client, le jeu interdit à un addon d'écrire seul dans le chat ou d
 **Les boutons d'annonce ou de MP ont disparu.**
 Ils sont cachés en combat (le jeu ne permet pas d'y toucher à ce moment-là). Ils reviennent à la fin du combat.
 
+**Les PU peuvent-ils réserver sans l'addon ?**
+Oui : c'est à ça que sert `!SR`. Ils chuchotent `!SR [objet] [objet]` à un officier qui a le droit Session, puis suivent exactement les mêmes règles que la guilde (points, tous les types de jet).
+
 **Mon `!SR` en MP n'a pas été pris en compte.**
 En instance, le texte des MP peut être caché aux addons. Envoie-le avant d'entrer. Vérifie aussi que l'officier a le droit Session et que la semaine n'est pas encore verrouillée.
 
 **Mon `/roll 110` a été refusé.**
-La fenêtre d'attribution dit pourquoi : pas de SR sur cet objet, déjà gagné cette semaine, pas dans le raid, hors guilde, mauvaise fourchette, deuxième jet, ou trop tard (plus de 2 secondes après la fin).
+La fenêtre d'attribution dit pourquoi : pas de SR sur cet objet, déjà gagné cette semaine, pas dans le raid, mauvaise fourchette, deuxième jet, ou trop tard (plus de 2 secondes après la fin).
 
 **Je ne peux plus changer mes SR.**
 La semaine est verrouillée (premier objet de la semaine, ou un officier l'a verrouillée). Les SR rouvrent avec la réinitialisation hebdomadaire.

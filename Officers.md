@@ -27,13 +27,14 @@ The recommended way: the master looter takes **all** the boss loot in their bags
 
 - **Pick the item**: click one of the loot icons (top right), drop an item from your bags on the item box, or type its number. `×1`: number of copies (left click +1, right click −1).
 - **Roll time**: the field at the top, in seconds (5 to 120, 15 by default). It applies to every item and to the one running; raiders' bars follow it.
-- **Start**: your click announces the item in raid chat (`/rw` if you lead or assist, `/ra` otherwise, `/p` in a group), with the ranges and the time, then starts the roll. **Free roll** does the same for a roll open to everyone (pickups included).
+- **Start**: your click announces the item in raid chat (`/rw` if you lead or assist, `/ra` otherwise, `/p` in a group), with the ranges and the time, then starts the roll.
 - The first item of the week locks the SRs.
 
 ## 4. Read the rolls
 
+- Guild members and pickups (PUGs) roll with exactly the same rules: a pickup who reserved the item by whispering `!SR` rolls SR with their points.
 - Rolls come in live, read from the chat. They are ranked by category (SR > +1 > +1 looted > +2 > Transmog), then by total. The SR total is roll + points.
-- Refused rolls show their reason: wrong range, no SR on it, already won this week, out of the guild, not in the raid, too late, second roll…
+- Refused rolls show their reason: wrong range, no SR on it, already won this week, not in the raid, too late, second roll…
 - Players who click **Pass** show as “pass”.
 - **Left click** a roll: that player becomes the winner instead of the ranking (click again to undo). It is recorded as the distributor's choice.
 - **Right click** a roll: removes it.
@@ -45,7 +46,7 @@ The recommended way: the master looter takes **all** the boss loot in their bags
 - **Validate**: your click announces the winner(s) in raid chat and records the attribution. If N copies dropped, the N best win.
 - **Reroll ties**: on a tie, your click announces it and only the tied players roll again, in their category.
 - **Announce**: sends the current text again.
-- **Nobody**: nobody wants it. Then choose **Free roll**, **Guild bank** or **Disenchant**.
+- **Nobody**: nobody wants it. Then choose **Guild bank** or **Disenchant**.
 - **Cancel**: stops the item without giving it.
 - Raiders with CorpSR also see the winner in their chat.
 
