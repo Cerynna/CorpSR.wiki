@@ -9,6 +9,7 @@
 - At the top, **My SR** shows one slot per SR you are allowed this week (2 by default; the GM may allow up to 10), and the state of the week: open, or locked since when.
 - The list shows every known item: its origin, how many SRs you put on it, your points on it, and **current** (in your SRs this week) or **reserve** (points kept from earlier weeks).
 - **Click** an item to reserve it. **Click again** for a double SR (if the GM allows it). **Right click** to remove one SR. Clicking a slot at the top empties it.
+- The raid list also gives each raid's **bosses** (when the raid comes from Dungeon Journal): pick a boss to see only its loot. Each row shows the boss, and the search also finds boss names.
 - You don't see an item? Drop it from your bags on **+ Item**, or type its item number. It is added to the known items for the whole guild.
 - Your SRs must be **placed again every week**. Your points stay.
 - Once the week is **locked**, nobody can change their SRs until the weekly reset, and everyone can see who reserved what.

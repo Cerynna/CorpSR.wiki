@@ -44,6 +44,16 @@ Reserving your own SRs needs no right. Rights are checked with the rank the auth
 - Items are learned when they drop (open loot, group loot rolls). Anyone can add one by dropping it or typing its number, here or in My SR.
 - **Right click** an item (Items right) to remove it. Points on it stay.
 
+### With Dungeon Journal
+
+If an officer with the Items right has the [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) addon (by Exehn), the loot of every raid it knows (Barrow Deeps, Hyjal Summit, Onyxia's Lair…) is added **by itself when they log in**, boss by boss.
+
+- Everyone sees these items, even members who don't have Dungeon Journal: they can be reserved before they ever drop.
+- The origin column shows “Raid · Boss”. Raid trash loot is listed as “Raid trash”.
+- When something is missing, a **Journal +N** button imports it on demand.
+- An item removed by hand, or a raid removed from the lists, is never brought back.
+- Only epic items (or better) are imported. CorpSR only reads Dungeon Journal's data: nothing of it is copied into CorpSR.
+
 ## Reset everything
 
 **Reset everything** (GM only, type `RESET` to confirm) starts over for the whole guild: points, SRs, sessions, history, items, settings and rights. Online members erase at once, the others when they log in. Any entry written before the reset is then refused everywhere. **It cannot be undone.**

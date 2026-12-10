@@ -44,6 +44,16 @@ Poser ses propres SR ne demande aucun droit. Les droits sont vérifiés avec le 
 - Les objets s'apprennent quand ils tombent (butin ouvert, jets de butin de groupe). N'importe qui peut en ajouter en le glissant ou en tapant son numéro, ici ou dans Mes SR.
 - **Clic droit** sur un objet (droit Objets) pour le retirer. Les points dessus restent.
 
+### Avec Dungeon Journal
+
+Si un officier qui a le droit Objets a l'addon [Dungeon Journal](https://www.curseforge.com/wow/addons/dungeonjournal) (d'Exehn), le butin de tous les raids qu'il connaît (Barrow Deeps, Sommet d'Hyjal, Repaire d'Onyxia…) s'ajoute **tout seul à sa connexion**, boss par boss.
+
+- Tout le monde voit ces objets, même les membres qui n'ont pas Dungeon Journal : on peut les réserver avant qu'ils soient tombés une seule fois.
+- La colonne d'origine montre « Raid · Boss ». Le butin des trash est rangé sous « Trash du raid ».
+- S'il manque quelque chose, un bouton **Journal +N** lance l'import à la demande.
+- Un objet retiré à la main, ou un raid retiré des listes, n'est jamais remis.
+- Seuls les objets épiques (ou mieux) sont importés. CorpSR lit seulement les données de Dungeon Journal : rien n'en est copié dans CorpSR.
+
 ## Tout réinitialiser
 
 **Tout réinitialiser** (GM seulement, taper `RESET` pour confirmer) repart de zéro pour toute la guilde : points, SR, sessions, historique, objets, réglages et droits. Les membres connectés effacent tout de suite, les autres à leur connexion. Toute écriture d'avant la réinitialisation est ensuite refusée partout. **Impossible à annuler.**

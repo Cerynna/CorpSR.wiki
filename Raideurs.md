@@ -9,6 +9,7 @@
 - En haut, **Mes SR** montre une case par SR permis cette semaine (2 par défaut ; le GM peut aller jusqu'à 10), et l'état de la semaine : ouverte, ou verrouillée depuis quand.
 - La liste montre tous les objets connus : leur origine, combien de SR tu as mis dessus, tes points dessus, et **en cours** (dans tes SR de la semaine) ou **réserve** (points gardés des semaines d'avant).
 - **Clic** sur un objet pour le réserver. **Reclic** pour un double SR (si le GM le permet). **Clic droit** pour retirer un SR. Un clic sur une case en haut la vide.
+- La liste des raids donne aussi les **boss** de chaque raid (quand le raid vient de Dungeon Journal) : choisis un boss pour ne voir que son butin. Chaque ligne montre le boss, et la recherche trouve aussi les noms de boss.
 - Un objet manque ? Glisse-le depuis tes sacs sur **+ Objet**, ou tape son numéro d'objet. Il rejoint les objets connus de toute la guilde.
 - Tes SR se **reposent chaque semaine**. Tes points restent.
 - Une fois la semaine **verrouillée**, plus personne ne change ses SR jusqu'à la réinitialisation hebdomadaire, et tout le monde voit qui a réservé quoi.
